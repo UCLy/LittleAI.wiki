@@ -6,5 +6,6 @@ Double cliquer sur le fichier téléchargé (node-v14.15.1-x64.msi)
 
 Automatically install the necessary tools ? coché
 
-Il installe différents outils dont chocolatry, Python3, Visualstudio2017
+Il installe différents outils dont chocolatry, Python3, Visualstudio2017, et demande de rebooter
+
 

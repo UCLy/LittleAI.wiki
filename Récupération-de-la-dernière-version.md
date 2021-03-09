@@ -1,6 +1,6 @@
 Se positionner dans le répertoire qui contient le projet
 ```
-cd c:\workspace\LittleAI
+cd C:\workspace\LittleAI
 ```
 Récupérer la dernire version
 ```

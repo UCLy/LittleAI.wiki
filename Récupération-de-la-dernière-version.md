@@ -5,7 +5,7 @@ cd c:\workspace\LittleAI
 Récupérer la dernire version
 ```
 git checkout dev
-git pull dev
+git pull
 ```
 Lancer le serveur
 ```

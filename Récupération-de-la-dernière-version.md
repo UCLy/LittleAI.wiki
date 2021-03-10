@@ -2,10 +2,10 @@ Se positionner dans le répertoire qui contient le projet
 ```
 cd C:\workspace\LittleAI
 ```
-Récupérer la dernire version
+Récupérer la dernire version d'une branche (exemple, la branche dev)
 ```
 git checkout dev
-git origin pull
+git pull origin dev
 ```
 Lancer le serveur
 ```

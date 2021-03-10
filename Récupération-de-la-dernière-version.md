@@ -1,4 +1,4 @@
-Se positionner dans le répertoire qui contient le projet
+Se positionner dans le répertoire qui contient le projet, par exemple
 ```
 cd C:\workspace\LittleAI
 ```

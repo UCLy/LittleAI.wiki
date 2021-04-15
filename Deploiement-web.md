@@ -10,4 +10,4 @@ Récupérer le code dans dist/index.html
 ```
 <script src="./main.c85f771f.js" class="consolegame"></script>
 ```
-S'assurer que le chemin relatif du fichier main js est `./`
+Dans l'attribut `src`, s'assurer que le chemin relatif du fichier main js est `./`

@@ -1,4 +1,4 @@
-Dans un terminal, se positionner sur la racine du projet 
+Dans un terminal, se positionner sur la racine du projet, par exemple : 
 ```
 cd C:\workspace\LittleAI
 ```

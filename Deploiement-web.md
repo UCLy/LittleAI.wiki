@@ -13,6 +13,6 @@ Récupérer le code de la balise `script` dans dist/index.html pour l'insérer s
 ```
 <script src="./main.c85f771f.js" class="consolegame"></script>
 ```
-Dans l'attribut `src`, s'assurer que le chemin relatif du fichier main js est `./`
+Dans l'attribut `src`, s'assurer que le chemin relatif du fichier main js est `./` (si nécessaire, ajouter le point).
 
 Copier tout le contenu du répertoire `dist` sur le serveur

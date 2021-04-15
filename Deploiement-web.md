@@ -11,3 +11,5 @@ Récupérer le code dans dist/index.html pour l'insérer sur la page ou le jeux 
 <script src="./main.c85f771f.js" class="consolegame"></script>
 ```
 Dans l'attribut `src`, s'assurer que le chemin relatif du fichier main js est `./`
+
+Copier tout le contenu du répertoire dist sur le serveur

@@ -2,7 +2,11 @@ Dans un terminal, se positionner sur la racine du projet
 ```
 cd C:\workspace\LittleAI
 ```
-saisir
+Produire la distribution avec parcel:
 ```
 parcel build ./src/index.html
+```
+Récupérer le code dans dist/index.html
+```
+<script src="./main.c85f771f.js" class="consolegame"></script>
 ```

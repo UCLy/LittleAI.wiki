@@ -19,3 +19,12 @@ Double cliquer sur le fichier d'installation et suivre l'installation standard
 Au lancement, Visual Studio Code propose de cloner le projet 
 
 ![Visual Studio Clone](https://user-images.githubusercontent.com/11695651/127283633-ecb39c7a-1322-4bd6-956d-6502addfac7c.png)
+
+# Installer npm
+
+Dans Visual Studio Code ouvrire une console powershell. Instller npm
+
+```
+npm install
+```
+

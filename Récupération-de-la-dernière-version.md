@@ -1,3 +1,12 @@
+# Depuis Visual Studio Code
+
+Bouton incone "controle de version" / "..." / Chekcout
+
+![Visual Studio Chekcout](https://user-images.githubusercontent.com/11695651/127282988-b5067d22-97b2-4605-b51f-b21dc55e516e.png)
+
+
+# En utilisant Git Bash
+
 Se positionner dans le répertoire qui contient le projet, par exemple
 ```
 cd C:\workspace\LittleAI

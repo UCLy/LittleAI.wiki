@@ -8,7 +8,7 @@ npm run build
 
 Les fichiers à deployer se trouvent dans le sous repertoire `dist `du projet.
 
-# Déployer avec parcel (depreciated)
+# Déployer avec parcel (deprecated)
 
 Dans un terminal, se positionner sur la racine du projet, par exemple : 
 ```

@@ -17,3 +17,5 @@ Double cliquer sur le fichier d'installation et suivre l'installation standard
 # Cloner le projet Little AI 
 
 Au lancement, Visual Studio Code propose de cloner le projet 
+
+![Visual Studio Clone](https://user-images.githubusercontent.com/11695651/127283633-ecb39c7a-1322-4bd6-956d-6502addfac7c.png)

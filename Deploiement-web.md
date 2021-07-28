@@ -1,3 +1,15 @@
+# Déployer avec npm buld
+
+Dans un terminal powershell,  se positionner sur la racine du projet, puis lancer la production de la distribution par exemple : 
+```
+cd C:\workspace\LittleAI
+npm run build
+```
+
+Les fichiers à deployer se trouvent dans le sous repertoire `dist `du projet.
+
+# Déployer avec parcel (depreciated)
+
 Dans un terminal, se positionner sur la racine du projet, par exemple : 
 ```
 cd C:\workspace\LittleAI

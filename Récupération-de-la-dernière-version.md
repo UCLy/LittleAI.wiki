@@ -1,6 +1,6 @@
 # Depuis Visual Studio Code
 
-Bouton incone "controle de version" / "..." / Chekcout
+Bouton incone `controle de version` / `...` / `Chekcout to...`
 
 ![Visual Studio Chekcout](https://user-images.githubusercontent.com/11695651/127282988-b5067d22-97b2-4605-b51f-b21dc55e516e.png)
 

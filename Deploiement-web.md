@@ -1,4 +1,4 @@
-# Déployer avec npm buld
+# Déployer avec npm build
 
 Dans un terminal powershell,  se positionner sur la racine du projet, puis lancer la production de la distribution par exemple : 
 ```

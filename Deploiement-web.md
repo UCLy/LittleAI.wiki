@@ -1,7 +1,7 @@
 # Prepare for deployment
 
-Make sure that there is no "force unlock all level" that we sometime use for development and test. 
-In file `index.js`, comment the line :
+S'assurer qu'il n'y a pas de "force unlock all level" parfois utilisé pour développement et test. 
+Dans le fichier `index.js`, commenter la ligne :
 
 ```
 localStorage.setItem('maxUnlockedLevel',10); 

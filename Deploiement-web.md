@@ -9,7 +9,7 @@ localStorage.setItem('maxUnlockedLevel',10);
 
 # Déployer avec npm build
 
-Dans un terminal powershell,  se positionner sur la racine du projet, puis lancer la production de la distribution par exemple : 
+Dans un terminal (powershell ou Visual Studio Terminal),  se positionner sur la racine du projet, puis lancer la production de la distribution par exemple : 
 ```
 cd C:\workspace\LittleAI
 npm run build

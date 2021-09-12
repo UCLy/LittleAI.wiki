@@ -1,3 +1,12 @@
+# Prepare for deployment
+
+Make sure that there is no "force unlock all level" that we sometime use for development and test. 
+In file `index.js`, comment the line :
+
+```
+localStorage.setItem('maxUnlockedLevel',10); 
+```
+
 # Déployer avec npm build
 
 Dans un terminal powershell,  se positionner sur la racine du projet, puis lancer la production de la distribution par exemple : 
